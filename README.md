@@ -1,4 +1,4 @@
-![VENOSO: Robot que se mueve por vibración](banner.webp)
+![VENOSO: Robot que se mueve por vibración](https://raw.githubusercontent.com/zonfriq/zonfriq/d0674320baa77bd6dd269ae9efeffa39ccdb4d64/docs/portadas/arana.webp)
 
 # VENOSO
 
